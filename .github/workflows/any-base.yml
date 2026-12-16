@@ -1,0 +1,9 @@
+name: any-base
+on:
+  pull_request:
+permissions: {}
+jobs:
+  any-base:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo any-base

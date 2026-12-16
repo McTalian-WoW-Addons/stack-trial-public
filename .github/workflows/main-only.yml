@@ -1,0 +1,10 @@
+name: main-only
+on:
+  pull_request:
+    branches: [main]
+permissions: {}
+jobs:
+  main-only:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo main-only
